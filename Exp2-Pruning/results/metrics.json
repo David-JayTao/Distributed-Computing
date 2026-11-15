@@ -1,0 +1,353 @@
+{
+  "student": {
+    "name": "刘酝潇",
+    "id": "09024211",
+    "school": "东南大学"
+  },
+  "seed": 0,
+  "started_utc": "2026-11-15T16:02:35.426287+00:00",
+  "source_notebook_sha256": "eae9862ae7bf2cb447fd60687220896b0b5d1e109f7c2d4758190b25c1119606",
+  "environment": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing-exp2\\Exp2-Pruning\\.venv\\Scripts\\python.exe",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8585216000,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_threads": 4,
+    "cudnn_benchmark": true,
+    "tf32": false,
+    "batch_size": 128,
+    "num_workers": 0
+  },
+  "checkpoint": {
+    "url": "https://hanlab18.mit.edu/files/course/labs/vgg.cifar.pretrained.pth",
+    "sha256": "6b4aff21d828395aded52a8f2d3144ceda75d645eb9f57ea38e025ca28ded21a"
+  },
+  "dense": {
+    "accuracy": 92.94999694824219,
+    "parameters": 9228362,
+    "size_mib": 35.203407287597656,
+    "size_mib_dense_storage": 35.203407287597656,
+    "macs": 606164480,
+    "cpu_latency_ms": 11.688409999915166,
+    "cpu_latency_samples_ms": [
+      11.480428999930155,
+      11.688409999915166,
+      13.458856999932323
+    ]
+  },
+  "weight_distribution": {
+    "backbone.conv0.weight": {
+      "mean": -0.00013940574717707932,
+      "std": 0.14561106264591217,
+      "fraction_abs_below_0_01": 0.07696758955717087,
+      "parameters": 1728
+    },
+    "backbone.conv1.weight": {
+      "mean": -0.003080726368352771,
+      "std": 0.02789938822388649,
+      "fraction_abs_below_0_01": 0.3775499165058136,
+      "parameters": 73728
+    },
+    "backbone.conv2.weight": {
+      "mean": -0.0015602445928379893,
+      "std": 0.018229037523269653,
+      "fraction_abs_below_0_01": 0.450653076171875,
+      "parameters": 294912
+    },
+    "backbone.conv3.weight": {
+      "mean": -0.002206145552918315,
+      "std": 0.01568414643406868,
+      "fraction_abs_below_0_01": 0.4887763261795044,
+      "parameters": 589824
+    },
+    "backbone.conv4.weight": {
+      "mean": -0.001078097615391016,
+      "std": 0.012981642037630081,
+      "fraction_abs_below_0_01": 0.5736575722694397,
+      "parameters": 1179648
+    },
+    "backbone.conv5.weight": {
+      "mean": -0.0012492109090089798,
+      "std": 0.009668059647083282,
+      "fraction_abs_below_0_01": 0.7149925231933594,
+      "parameters": 2359296
+    },
+    "backbone.conv6.weight": {
+      "mean": -0.00032640493009239435,
+      "std": 0.006916958838701248,
+      "fraction_abs_below_0_01": 0.8633884787559509,
+      "parameters": 2359296
+    },
+    "backbone.conv7.weight": {
+      "mean": -3.729658419615589e-05,
+      "std": 0.004607823211699724,
+      "fraction_abs_below_0_01": 0.9594099521636963,
+      "parameters": 2359296
+    },
+    "classifier.weight": {
+      "mean": -2.858864718291443e-05,
+      "std": 0.09969092160463333,
+      "fraction_abs_below_0_01": 0.06816406548023224,
+      "parameters": 5120
+    }
+  },
+  "q2_original_mask_check": true,
+  "q3_nonzeros": 10,
+  "sensitivity": {
+    "sparsities": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.7999999999999999,
+      0.8999999999999999
+    ],
+    "layers": {
+      "backbone.conv0.weight": [
+        92.41999816894531,
+        91.18999481201172,
+        87.54999542236328,
+        83.38999938964844,
+        69.40999603271484,
+        31.810001373291016
+      ],
+      "backbone.conv1.weight": [
+        92.92999267578125,
+        92.87999725341797,
+        92.70999908447266,
+        92.39999389648438,
+        91.31999969482422,
+        84.77999877929688
+      ],
+      "backbone.conv2.weight": [
+        92.93999481201172,
+        92.63999938964844,
+        92.45999908447266,
+        91.7699966430664,
+        89.8499984741211,
+        78.55999755859375
+      ],
+      "backbone.conv3.weight": [
+        92.85999298095703,
+        92.7199935913086,
+        92.22999572753906,
+        91.08999633789062,
+        85.3499984741211,
+        51.30999755859375
+      ],
+      "backbone.conv4.weight": [
+        92.87999725341797,
+        92.67999267578125,
+        92.2199935913086,
+        89.47000122070312,
+        76.87000274658203,
+        38.779998779296875
+      ],
+      "backbone.conv5.weight": [
+        92.91999816894531,
+        92.70999908447266,
+        92.62999725341797,
+        91.87999725341797,
+        89.9000015258789,
+        82.18999481201172
+      ],
+      "backbone.conv6.weight": [
+        92.93999481201172,
+        92.85999298095703,
+        92.64999389648438,
+        92.0999984741211,
+        90.58000183105469,
+        83.6500015258789
+      ],
+      "backbone.conv7.weight": [
+        92.93999481201172,
+        92.91999816894531,
+        92.87999725341797,
+        92.80999755859375,
+        92.62999725341797,
+        91.33999633789062
+      ],
+      "classifier.weight": [
+        92.90999603271484,
+        92.82999420166016,
+        92.80999755859375,
+        92.9699935913086,
+        92.67999267578125,
+        92.5199966430664
+      ]
+    }
+  },
+  "fine_grained": {
+    "sparsity_dict": {
+      "backbone.conv0.weight": 0.3,
+      "backbone.conv1.weight": 0.7987831539577908,
+      "backbone.conv2.weight": 0.6987831539577907,
+      "backbone.conv3.weight": 0.6987831539577907,
+      "backbone.conv4.weight": 0.6987831539577907,
+      "backbone.conv5.weight": 0.6987831539577907,
+      "backbone.conv6.weight": 0.6987831539577907,
+      "backbone.conv7.weight": 0.8987831539577906,
+      "classifier.weight": 0.3
+    },
+    "selection": "scan loss <=0.8 percentage points; protect first conv/classifier; additive budget calibration",
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss": 0.06557111424922943,
+        "accuracy": 92.30999755859375,
+        "seconds": 95.55251979999593
+      },
+      {
+        "epoch": 2,
+        "loss": 0.05164102547883988,
+        "accuracy": 92.68999481201172,
+        "seconds": 88.93928540000343
+      },
+      {
+        "epoch": 3,
+        "loss": 0.04305616020798683,
+        "accuracy": 92.69999694824219,
+        "seconds": 100.39067429999704
+      },
+      {
+        "epoch": 4,
+        "loss": 0.03459706125855446,
+        "accuracy": 93.00999450683594,
+        "seconds": 84.0379849000019
+      },
+      {
+        "epoch": 5,
+        "loss": 0.029860829326510428,
+        "accuracy": 92.91999816894531,
+        "seconds": 84.7113551000075
+      }
+    ],
+    "accuracy_before_finetune": 74.18999481201172,
+    "size_ratio": 0.2500000596046448,
+    "size_mib": 8.800853729248047,
+    "accuracy": 93.00999450683594,
+    "nonzero_parameters": 2307091,
+    "disk_bytes": 36953213,
+    "target_accuracy_pass": true,
+    "target_size_pass": true,
+    "parameters": 9228362,
+    "size_mib_dense_storage": 35.203407287597656,
+    "macs": 606164480,
+    "cpu_latency_ms": 14.270099999994272,
+    "cpu_latency_samples_ms": [
+      14.270099999994272,
+      14.499038999929326,
+      11.831513999932213
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "sparsity_dict": {
+          "backbone.conv0.weight": 0.3,
+          "backbone.conv1.weight": 0.7987831539577908,
+          "backbone.conv2.weight": 0.6987831539577907,
+          "backbone.conv3.weight": 0.6987831539577907,
+          "backbone.conv4.weight": 0.6987831539577907,
+          "backbone.conv5.weight": 0.6987831539577907,
+          "backbone.conv6.weight": 0.6987831539577907,
+          "backbone.conv7.weight": 0.8987831539577906,
+          "classifier.weight": 0.3
+        },
+        "baseline_accuracy": 92.94999694824219,
+        "accuracy_before_finetune": 74.18999481201172,
+        "accuracy_after_finetune": 93.00999450683594,
+        "size_ratio": 0.2500000596046448,
+        "accuracy_target_pass": true,
+        "size_target_pass": true
+      }
+    ]
+  },
+  "q6_pruned_macs_check": 305388064,
+  "channel": {
+    "unsorted_accuracy": 28.139999389648438,
+    "prune_ratio": 0.3,
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss": 0.13926649791240692,
+        "accuracy": 90.41000366210938,
+        "seconds": 72.56046599999536
+      },
+      {
+        "epoch": 2,
+        "loss": 0.09850976834058761,
+        "accuracy": 91.40999603271484,
+        "seconds": 61.88342310000735
+      },
+      {
+        "epoch": 3,
+        "loss": 0.0611624796628952,
+        "accuracy": 92.17999267578125,
+        "seconds": 62.71976729999005
+      },
+      {
+        "epoch": 4,
+        "loss": 0.04384012611269951,
+        "accuracy": 92.62999725341797,
+        "seconds": 60.675304399992456
+      },
+      {
+        "epoch": 5,
+        "loss": 0.0367925545245409,
+        "accuracy": 92.77999877929688,
+        "seconds": 68.22372769999492
+      }
+    ],
+    "sorting_max_abs_logit_error": 2.384185791015625e-06,
+    "sorted_dense_accuracy": 92.94999694824219,
+    "sorted_pruned_accuracy": 36.80999755859375,
+    "accuracy": 92.77999877929688,
+    "disk_bytes": 25870693,
+    "parameters": 5013666,
+    "size_mib_dense_storage": 19.12561798095703,
+    "macs": 305388064,
+    "cpu_latency_ms": 7.188678000093205,
+    "cpu_latency_samples_ms": [
+      8.816767999960575,
+      7.188678000093205,
+      6.0350860000471584
+    ],
+    "macs_reduction": 0.4961960423679065,
+    "parameters_reduction": 0.45671116932777456,
+    "latency_reduction": 0.38497383304098853,
+    "cpu_speedup": 1.6259470795275044
+  },
+  "latency_protocol": {
+    "device": "CPU",
+    "shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "threads": 4,
+    "warmup": 20,
+    "tests": 100,
+    "repetitions": 3,
+    "timer": "time.perf_counter",
+    "statistic": "median of 3 means",
+    "dtype": "float32"
+  },
+  "total_seconds": 1042.3939099999989,
+  "peak_gpu_memory_bytes": 2315871232,
+  "dataset": {
+    "name": "CIFAR-10",
+    "train_images": 50000,
+    "test_images": 10000,
+    "official_url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+    "archive_md5": "c58f30108f718f92721af3b95e74349a",
+    "archive_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+    "acquisition": "verified local cache from another project after official download timed out",
+    "note": "torchvision verified the archive and extracted batch hashes"
+  }
+}

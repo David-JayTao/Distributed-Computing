@@ -1,0 +1,34 @@
+{
+  "notebook_code_cells": 34,
+  "executed_cells": 34,
+  "original_notebook_sha256": "eae9862ae7bf2cb447fd60687220896b0b5d1e109f7c2d4758190b25c1119606",
+  "notebook_errors": 0,
+  "question_2_original_check": true,
+  "question_3_nonzeros": 10,
+  "question_6_macs_check": 305388064,
+  "question_5_size_target_met": true,
+  "question_5_accuracy_target_met": true,
+  "fine_grained_epochs": 5,
+  "channel_epochs": 5,
+  "sensitivity_points": 54,
+  "sorting_max_abs_logit_error": 2.384185791015625e-06,
+  "pdf_pages": 4,
+  "zip_members": [
+    "09024211_刘酝潇_Lab2.ipynb",
+    "09024211_刘酝潇_Lab2_Report.pdf"
+  ],
+  "zip_crc_check": "passed",
+  "zip_member_sha256_match": true,
+  "git_changed_paths": [
+    "?? .gitignore",
+    "?? \"09024211_\\345\\210\\230\\351\\205\\235\\346\\275\\207_Lab2.ipynb\"",
+    "?? README.md",
+    "?? report/",
+    "?? requirements.txt",
+    "?? results/",
+    "?? scripts/",
+    "?? submission/",
+    "?? \"\\344\\273\\273\\345\\212\\241\\350\\256\\260\\345\\275\\225.md\"",
+    "?? \"\\345\\255\\246\\344\\271\\240\\345\\257\\274\\350\\247\\210.md\""
+  ]
+}
