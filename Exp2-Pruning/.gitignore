@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+checkpoints/
+*.pth
+*.pt
+report/*.aux
+report/*.log
+report/*.out
+report/*.xdv
+report/*.fls
+report/*.fdb_latexmk
+report/*.pdf
+results/preview/
