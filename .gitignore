@@ -8,3 +8,7 @@ Exp1-MapReduce/mit-lab/src/mrapps/*.so
 Exp1-MapReduce/mit-lab/src/mr/mr-out-*
 Exp1-MapReduce/mit-lab/src/mr/mr-tmp-*/
 Exp1-MapReduce/mit-lab/src/mr/mr-*.txt
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*:Zone.Identifier
