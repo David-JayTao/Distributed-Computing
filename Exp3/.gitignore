@@ -1,0 +1,13 @@
+checkpoints/
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.xdv
+report/*.fls
+report/*.fdb_latexmk
+results/preview/

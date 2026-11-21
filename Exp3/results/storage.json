@@ -1,0 +1,20 @@
+{
+  "8": {
+    "packed_file_bytes": 9294909,
+    "packed_payload_bytes": 9276200,
+    "training_checkpoint_bytes": 110750759,
+    "all_tensors_exact_roundtrip": true
+  },
+  "4": {
+    "packed_file_bytes": 4674749,
+    "packed_payload_bytes": 4656136,
+    "training_checkpoint_bytes": 110742119,
+    "all_tensors_exact_roundtrip": true
+  },
+  "2": {
+    "packed_file_bytes": 2368445,
+    "packed_payload_bytes": 2349992,
+    "training_checkpoint_bytes": 110741543,
+    "all_tensors_exact_roundtrip": true
+  }
+}

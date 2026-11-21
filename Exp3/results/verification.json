@@ -1,0 +1,20 @@
+{
+  "passed": 14,
+  "checks": [
+    "saturating int8 conversion",
+    "saturating int32 bias conversion",
+    "constant and one-sided activation ranges",
+    "centroid means and empty-cluster preservation",
+    "large-tensor k-means decode and bitwidth bound",
+    "CPU linear bias-shift algebra",
+    "GPU linear reference and optional bias",
+    "CPU/GPU convolution with zero-point padding and groups",
+    "GPU dilated convolution against independent float64 reference",
+    "Conv-BN equivalence",
+    "all three original course numerical fixtures",
+    "8-bit packed checkpoint exact roundtrip",
+    "4-bit packed checkpoint exact roundtrip",
+    "2-bit packed checkpoint exact roundtrip"
+  ],
+  "all_passed": true
+}
