@@ -11,6 +11,9 @@ import nbformat
 root = Path(__file__).resolve().parents[1]
 name = '09024211_刘酝潇_Lab2'
 notebook = root / f'{name}.ipynb'
+chinese = root / f'{name}_中文版.ipynb'
+if chinese.exists():
+    notebook = chinese
 pdf = root / 'submission' / f'{name}_Report.pdf'
 archive = root / 'submission' / f'{name}.zip'
 nb = nbformat.read(notebook, as_version=4)
@@ -20,8 +23,8 @@ assert all(c.execution_count is not None for c in codes), 'not all code cells we
 assert all(o.output_type != 'error' for c in codes for o in c.get('outputs', [])), 'notebook contains error output'
 output_text = '\n'.join(o.get('text', '') for c in codes for o in c.get('outputs', []) if o.output_type == 'stream')
 assert '* Test failed.' not in output_text
-assert output_text.count('* Test passed.') >= 2
-assert '* Check passed. Right MACs for the pruned model.' in output_text
+assert output_text.count('* Test passed.') + output_text.count('* 检查通过。') >= 2
+assert '* Check passed. Right MACs for the pruned model.' in output_text or '* 检查通过：剪枝模型的 MACs 正确。' in output_text
 assert 'assert pruned_macs == 305388064' in nb.cells[80].source
 assert 'torch.testing.assert_close' in nb.cells[87].source
 assert all('**回答：**' in nb.cells[i].source for i in [31, 33, 57, 59, 61, 96, 98, 102, 104])

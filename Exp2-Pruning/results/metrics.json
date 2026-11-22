@@ -5,12 +5,12 @@
     "school": "东南大学"
   },
   "seed": 0,
-  "started_utc": "2026-11-15T16:02:35.426287+00:00",
+  "started_utc": "2026-11-22T07:54:21.641396+00:00",
   "source_notebook_sha256": "eae9862ae7bf2cb447fd60687220896b0b5d1e109f7c2d4758190b25c1119606",
   "environment": {
     "os": "Windows-10-10.0.26200-SP0",
     "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
-    "executable": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing-exp2\\Exp2-Pruning\\.venv\\Scripts\\python.exe",
+    "executable": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing\\Exp2-Pruning\\.venv\\Scripts\\python.exe",
     "torch": "2.11.0+cu128",
     "torchvision": "0.26.0+cu128",
     "cuda_runtime": "12.8",
@@ -33,11 +33,11 @@
     "size_mib": 35.203407287597656,
     "size_mib_dense_storage": 35.203407287597656,
     "macs": 606164480,
-    "cpu_latency_ms": 11.688409999915166,
+    "cpu_latency_ms": 14.827014000038616,
     "cpu_latency_samples_ms": [
-      11.480428999930155,
-      11.688409999915166,
-      13.458856999932323
+      14.827014000038616,
+      15.222633999946993,
+      14.25326299999142
     ]
   },
   "weight_distribution": {
@@ -198,39 +198,39 @@
     "epochs": [
       {
         "epoch": 1,
-        "loss": 0.06557111424922943,
-        "accuracy": 92.30999755859375,
-        "seconds": 95.55251979999593
+        "loss": 0.06554011901140214,
+        "accuracy": 92.33999633789062,
+        "seconds": 93.40648190000502
       },
       {
         "epoch": 2,
-        "loss": 0.05164102547883988,
-        "accuracy": 92.68999481201172,
-        "seconds": 88.93928540000343
+        "loss": 0.05167805418610573,
+        "accuracy": 92.69999694824219,
+        "seconds": 92.4294213999965
       },
       {
         "epoch": 3,
-        "loss": 0.04305616020798683,
-        "accuracy": 92.69999694824219,
-        "seconds": 100.39067429999704
+        "loss": 0.04300523945569992,
+        "accuracy": 92.67999267578125,
+        "seconds": 94.02284299999883
       },
       {
         "epoch": 4,
-        "loss": 0.03459706125855446,
-        "accuracy": 93.00999450683594,
-        "seconds": 84.0379849000019
+        "loss": 0.034640449969172475,
+        "accuracy": 92.97999572753906,
+        "seconds": 93.94460999999137
       },
       {
         "epoch": 5,
-        "loss": 0.029860829326510428,
-        "accuracy": 92.91999816894531,
-        "seconds": 84.7113551000075
+        "loss": 0.02980899573802948,
+        "accuracy": 92.88999938964844,
+        "seconds": 93.67528350000794
       }
     ],
     "accuracy_before_finetune": 74.18999481201172,
     "size_ratio": 0.2500000596046448,
     "size_mib": 8.800853729248047,
-    "accuracy": 93.00999450683594,
+    "accuracy": 92.97999572753906,
     "nonzero_parameters": 2307091,
     "disk_bytes": 36953213,
     "target_accuracy_pass": true,
@@ -238,11 +238,11 @@
     "parameters": 9228362,
     "size_mib_dense_storage": 35.203407287597656,
     "macs": 606164480,
-    "cpu_latency_ms": 14.270099999994272,
+    "cpu_latency_ms": 15.240058999916073,
     "cpu_latency_samples_ms": [
-      14.270099999994272,
-      14.499038999929326,
-      11.831513999932213
+      15.240058999916073,
+      17.420593999995617,
+      13.304919000074733
     ],
     "attempts": [
       {
@@ -260,7 +260,7 @@
         },
         "baseline_accuracy": 92.94999694824219,
         "accuracy_before_finetune": 74.18999481201172,
-        "accuracy_after_finetune": 93.00999450683594,
+        "accuracy_after_finetune": 92.97999572753906,
         "size_ratio": 0.2500000596046448,
         "accuracy_target_pass": true,
         "size_target_pass": true
@@ -274,53 +274,53 @@
     "epochs": [
       {
         "epoch": 1,
-        "loss": 0.13926649791240692,
-        "accuracy": 90.41000366210938,
-        "seconds": 72.56046599999536
+        "loss": 0.13940955304622651,
+        "accuracy": 90.45999908447266,
+        "seconds": 75.24293279999983
       },
       {
         "epoch": 2,
-        "loss": 0.09850976834058761,
+        "loss": 0.0983753241109848,
         "accuracy": 91.40999603271484,
-        "seconds": 61.88342310000735
+        "seconds": 68.871885200002
       },
       {
         "epoch": 3,
-        "loss": 0.0611624796628952,
-        "accuracy": 92.17999267578125,
-        "seconds": 62.71976729999005
+        "loss": 0.061662345769405366,
+        "accuracy": 92.35999298095703,
+        "seconds": 69.93037529999856
       },
       {
         "epoch": 4,
-        "loss": 0.04384012611269951,
-        "accuracy": 92.62999725341797,
-        "seconds": 60.675304399992456
+        "loss": 0.044273563898801806,
+        "accuracy": 92.7199935913086,
+        "seconds": 71.54178520001005
       },
       {
         "epoch": 5,
-        "loss": 0.0367925545245409,
-        "accuracy": 92.77999877929688,
-        "seconds": 68.22372769999492
+        "loss": 0.03680613663911819,
+        "accuracy": 92.79999542236328,
+        "seconds": 68.94194410000637
       }
     ],
-    "sorting_max_abs_logit_error": 2.384185791015625e-06,
+    "sorting_max_abs_logit_error": 3.0994415283203125e-06,
     "sorted_dense_accuracy": 92.94999694824219,
     "sorted_pruned_accuracy": 36.80999755859375,
-    "accuracy": 92.77999877929688,
+    "accuracy": 92.79999542236328,
     "disk_bytes": 25870693,
     "parameters": 5013666,
     "size_mib_dense_storage": 19.12561798095703,
     "macs": 305388064,
-    "cpu_latency_ms": 7.188678000093205,
+    "cpu_latency_ms": 11.322054999909597,
     "cpu_latency_samples_ms": [
-      8.816767999960575,
-      7.188678000093205,
-      6.0350860000471584
+      8.8530890000402,
+      11.322054999909597,
+      12.175379999971483
     ],
     "macs_reduction": 0.4961960423679065,
     "parameters_reduction": 0.45671116932777456,
-    "latency_reduction": 0.38497383304098853,
-    "cpu_speedup": 1.6259470795275044
+    "latency_reduction": 0.2363900782800834,
+    "cpu_speedup": 1.3095691550833313
   },
   "latency_protocol": {
     "device": "CPU",
@@ -338,7 +338,7 @@
     "statistic": "median of 3 means",
     "dtype": "float32"
   },
-  "total_seconds": 1042.3939099999989,
+  "total_seconds": 3035.249474600001,
   "peak_gpu_memory_bytes": 2315871232,
   "dataset": {
     "name": "CIFAR-10",

@@ -9,13 +9,19 @@ name = '09024211_刘酝潇_实验三'
 submission = ROOT / 'submission'
 pdf = submission / (name + '报告.pdf')
 assert pdf.is_file(), pdf
-nb = json.loads((ROOT / '09024211_刘酝潇_Lab3.ipynb').read_text(encoding='utf-8'))
+notebook_name = '09024211_刘酝潇_Lab3_中文版.ipynb' if (ROOT / '09024211_刘酝潇_Lab3_中文版.ipynb').exists() else '09024211_刘酝潇_Lab3.ipynb'
+nb = json.loads((ROOT / notebook_name).read_text(encoding='utf-8'))
 cells = [c for c in nb['cells'] if c['cell_type'] == 'code']
 assert all(c['execution_count'] is not None for c in cells)
 assert not any(o['output_type'] == 'error' for c in cells for o in c.get('outputs', []))
-assert 'ALL CELLS COMPLETED' in (ROOT / 'results/execution.log').read_text(encoding='utf-8')
+if '_中文版' in notebook_name:
+    assert nb['metadata']['verified_run']['all_cells_completed']
+else:
+    assert 'ALL CELLS COMPLETED' in (ROOT / 'results/execution.log').read_text(encoding='utf-8')
 assert json.loads((ROOT / 'results/verification.json').read_text())['all_passed']
-files = [ROOT / f for f in ['.gitignore', 'Lab3.ipynb', '09024211_刘酝潇_Lab3.ipynb', 'lab3.py', 'README.md', 'requirements.txt']]
+files = [ROOT / f for f in ['.gitignore', 'Lab3.ipynb', notebook_name, 'lab3.py', 'README.md', 'requirements.txt']]
+if (ROOT / 'lab3_中文版.py').exists():
+    files.append(ROOT / 'lab3_中文版.py')
 for dirname, allowed in [('scripts', {'.py'}), ('report', {'.tex', '.pdf'}), ('results', {'.json', '.csv', '.log'})]:
     files.extend(p for p in (ROOT / dirname).rglob('*') if p.is_file()
         and p.suffix in allowed and '__pycache__' not in p.parts and 'preview' not in p.parts

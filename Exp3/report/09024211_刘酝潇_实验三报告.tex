@@ -54,7 +54,7 @@
 \end{tabular}
 \vfill
 \begin{tcolorbox}
-\textbf{实测摘要}\quad FP32：92.95\%；4-bit 码本微调：92.70\%；
+\textbf{实测摘要}\quad FP32：92.95\%；4-bit 码本微调：92.66\%；
 线性 INT8：92.85\%。全部结果来自本机完整 10,000 张测试图片，附完整运行代码、原始指标与可编辑报告源文件。
 \end{tcolorbox}
 \vspace{8mm}
@@ -157,8 +157,8 @@ Q9.2：ReLU 后的最小实数为 0，对应 $Z_y=q_{\min}$。负数在重量化
 \begin{tabular}{@{}lrrrrr@{}}\toprule
 方法 & 初始准确率 & 最佳准确率 & 相对 FP32 下降 & QAT 轮数 & 文件/MiB \\\midrule
 8-bit K-means & 92.91 & 92.91 & 0.04 & 0 & 8.864 \\
-4-bit K-means & 91.79 & 92.70 & 0.25 & 1 & 4.458 \\
-2-bit K-means & 20.51 & 92.29 & 0.66 & 5 & 2.259 \\
+4-bit K-means & 91.78 & 92.66 & 0.29 & 1 & 4.458 \\
+2-bit K-means & 20.47 & 92.28 & 0.67 & 5 & 2.259 \\
 线性 INT8 & 92.85 & 92.85 & 0.10 & 0 & 8.826 \\\bottomrule
 \end{tabular}
 \end{table}
@@ -172,14 +172,14 @@ Q9.2：ReLU 后的最小实数为 0，对应 $Z_y=q_{\min}$。负数在重量化
 \caption{QAT 每轮准确率（\%）；4-bit 达到阈值后提前停止}
 \begin{tabular}{@{}crr@{}}\toprule
 Epoch & 4-bit & 2-bit \\\midrule
-1 & 92.70 & 92.10 \\
-2 & -- & 92.10 \\
-3 & -- & 92.17 \\
+1 & 92.66 & 92.10 \\
+2 & -- & 92.04 \\
+3 & -- & 92.19 \\
 4 & -- & 92.09 \\
-5 & -- & 92.29 \\
+5 & -- & 92.28 \\
 \bottomrule\end{tabular}
 \end{table}
-4-bit 最佳准确率为 92.70\%，相对 FP32 下降 0.25 个百分点；其真实打包文件为 4.458 MiB。2-bit 最佳准确率为 92.29\%，下降 0.66 个百分点，未达到 0.5 个百分点的目标，不能描述为无损压缩。最优结果应结合位宽、误差容忍度与具体部署方式选择。
+4-bit 最佳准确率为 92.66\%，相对 FP32 下降 0.29 个百分点；其真实打包文件为 4.458 MiB。2-bit 最佳准确率为 92.28\%，下降 0.67 个百分点，未达到 0.5 个百分点的目标，不能描述为无损压缩。最优结果应结合位宽、误差容忍度与具体部署方式选择。
 
 \begin{figure}[H]\centering
 \includegraphics[width=\linewidth]{figures/training_storage.pdf}

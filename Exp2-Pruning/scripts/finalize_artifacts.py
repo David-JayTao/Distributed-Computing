@@ -3,6 +3,7 @@ import json
 import hashlib
 from pathlib import Path
 import nbformat
+import argparse
 
 root = Path(__file__).resolve().parents[1]
 m = json.loads((root / 'results/metrics.json').read_text('utf-8'))
@@ -26,7 +27,10 @@ sensitive = min(conv, key=lambda k: sum(conv[k]) / len(conv[k]))
 sens_mean = sum(conv[sensitive]) / len(conv[sensitive])
 least = max(conv, key=lambda k: sum(conv[k]) / len(conv[k]))
 name = '09024211_刘酝潇_Lab2'
-path = root / f'{name}.ipynb'
+parser = argparse.ArgumentParser()
+parser.add_argument('--notebook', default=f'{name}.ipynb')
+args = parser.parse_args()
+path = root / args.notebook
 nb = nbformat.read(path, as_version=4)
 answers = {
 31: '实际直方图显示，各层权重主要集中在零附近，两侧存在正负尾部，层间标准差与尾部宽度不同。部分中后卷积层的零附近尖峰比首卷积和分类层更明显。各层的均值、标准差及 |w|<0.01 的比例已写入 metrics.json；不能由此断言所有层都严格服从高斯分布。',
@@ -173,7 +177,7 @@ CPU 使用 @THREADS@ 线程，FP32、batch=1，20 次 warmup 后连续计时 100
 \section{总结、问题处理与局限}
 实验完成两种剪枝算法、54 点敏感度扫描和两组 5 Epoch 微调，实测总耗时 @TOTAL@ s（不含依赖安装和下载），峰值已分配 GPU 显存 @PEAK@ GiB。数据与权重来源、SHA256、随机种子、逐 Epoch 时间和 CPU 多组计时均写入 JSON/CSV，Notebook 保留全部关键输出。
 
-Windows 兼容修复包括移除 Colab shell 重定向、保留 TLS 证书验证、显式安全加载权重、采用单进程 DataLoader，并修正余弦调度周期与通道模块元数据。原工作区已有大量暂存删除，实验在独立稀疏工作树中完成，未改动实验一。
+Windows 兼容修复包括移除 Colab shell 重定向、保留 TLS 证书验证、显式安全加载权重、采用单进程 DataLoader，并修正余弦调度周期与通道模块元数据。本次在统一的主仓库和本机 CUDA 虚拟环境中，从新内核完整运行中文版 Notebook；报告与中文版采用同一批实测结果。
 
 本实验使用 CIFAR-10 测试集进行敏感度选择与最佳 Epoch 选择，存在测试集复用带来的乐观偏差；正式研究应从训练集划出独立验证集，并用未参与选择的测试集作最终评估。这里只运行单随机种子，未估计跨种子的方差，CPU 三组测量也不足以覆盖所有系统负载。本报告所有数值均来自本次真实运行，未将稀疏权重理论大小等同于实际文件压缩。
 \vspace{2pt}{\footnotesize 参考：课程 Lab2.ipynb 与实验安排；MIT 6.5940 EfficientML.ai；PyTorch 官方 Windows 安装说明（pytorch.org/get-started/locally/）。}

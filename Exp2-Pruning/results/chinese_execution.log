@@ -1,0 +1,305 @@
+本机内核解释器：C:\LYX\01_code\PersonalRepos\Distributed-Computing\Exp2-Pruning\.venv\Scripts\python.exe
+实验2：开始第 7 号单元
+实验2：完成第 7 号单元，用时 0.41 秒
+Python 解释器： C:\LYX\01_code\PersonalRepos\Distributed-Computing\Exp2-Pruning\.venv\Scripts\python.exe
+依赖版本： {'torch': '2.11.0+cu128', 'torchvision': '0.26.0+cu128', 'torchprofile': '0.1.0', 'nbclient': '0.11.0'}
+
+实验2：开始第 8 号单元
+实验2：完成第 8 号单元，用时 49.58 秒
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing\\Exp2-Pruning\\.venv\\Scripts\\python.exe",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_memory_bytes": 8585216000,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_threads": 4,
+  "cudnn_benchmark": true,
+  "tf32": false,
+  "batch_size": 128,
+  "num_workers": 0
+}
+
+实验2：开始第 9 号单元
+实验2：完成第 9 号单元，用时 0.09 秒
+实验2：开始第 10 号单元
+实验2：完成第 10 号单元，用时 0.06 秒
+实验2：开始第 11 号单元
+实验2：完成第 11 号单元，用时 0.07 秒
+实验2：开始第 12 号单元
+实验2：完成第 12 号单元，用时 0.07 秒
+实验2：开始第 13 号单元
+实验2：完成第 13 号单元，用时 0.08 秒
+实验2：开始第 15 号单元
+实验2：完成第 15 号单元，用时 0.05 秒
+实验2：开始第 17 号单元
+实验2：完成第 17 号单元，用时 0.08 秒
+实验2：开始第 19 号单元
+实验2：完成第 19 号单元，用时 1.37 秒
+已加载： https://hanlab18.mit.edu/files/course/labs/vgg.cifar.pretrained.pth
+
+实验2：开始第 20 号单元
+实验2：完成第 20 号单元，用时 7.31 秒
+实验2：开始第 23 号单元
+实验2：完成第 23 号单元，用时 1773.25 秒
+稠密模型准确率=92.95%
+稠密模型大小=35.20 MiB
+
+实验2：开始第 28 号单元
+实验2：完成第 28 号单元，用时 34.65 秒
+实验2：开始第 39 号单元
+实验2：完成第 39 号单元，用时 0.02 秒
+实验2：开始第 41 号单元
+实验2：完成第 41 号单元，用时 1.18 秒
+* 检查细粒度剪枝 fine_grained_prune()
+    目标稀疏度： 0.75
+        剪枝前稀疏度： 0.04
+        剪枝后稀疏度： 0.76
+        剪枝掩码稀疏度： 0.76
+* 检查通过。
+
+实验2：开始第 44 号单元
+实验2：完成第 44 号单元，用时 1.05 秒
+* 检查细粒度剪枝 fine_grained_prune()
+    目标稀疏度： 0.60
+        剪枝前稀疏度： 0.04
+        剪枝后稀疏度： 0.60
+        剪枝掩码稀疏度： 0.60
+* 检查通过。
+
+实验2：开始第 46 号单元
+实验2：完成第 46 号单元，用时 0.02 秒
+实验2：开始第 51 号单元
+实验2：完成第 51 号单元，用时 0.02 秒
+实验2：开始第 53 号单元
+实验2：完成第 53 号单元，用时 337.17 秒
+
+    sparsity=0.40: accuracy=92.42%
+
+    sparsity=0.50: accuracy=91.19%
+
+    sparsity=0.60: accuracy=87.55%
+
+    sparsity=0.70: accuracy=83.39%
+
+    sparsity=0.80: accuracy=69.41%
+
+    sparsity=0.90: accuracy=31.81%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.42%, 91.19%, 87.55%, 83.39%, 69.41%, 31.81%]
+
+    sparsity=0.40: accuracy=92.93%
+
+    sparsity=0.50: accuracy=92.88%
+
+    sparsity=0.60: accuracy=92.71%
+
+    sparsity=0.70: accuracy=92.40%
+
+    sparsity=0.80: accuracy=91.32%
+
+    sparsity=0.90: accuracy=84.78%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.93%, 92.88%, 92.71%, 92.40%, 91.32%, 84.78%]
+
+    sparsity=0.40: accuracy=92.94%
+
+    sparsity=0.50: accuracy=92.64%
+
+    sparsity=0.60: accuracy=92.46%
+
+    sparsity=0.70: accuracy=91.77%
+
+    sparsity=0.80: accuracy=89.85%
+
+    sparsity=0.90: accuracy=78.56%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.94%, 92.64%, 92.46%, 91.77%, 89.85%, 78.56%]
+
+    sparsity=0.40: accuracy=92.86%
+
+    sparsity=0.50: accuracy=92.72%
+
+    sparsity=0.60: accuracy=92.23%
+
+    sparsity=0.70: accuracy=91.09%
+
+    sparsity=0.80: accuracy=85.35%
+
+    sparsity=0.90: accuracy=51.31%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.86%, 92.72%, 92.23%, 91.09%, 85.35%, 51.31%]
+
+    sparsity=0.40: accuracy=92.88%
+
+    sparsity=0.50: accuracy=92.68%
+
+    sparsity=0.60: accuracy=92.22%
+
+    sparsity=0.70: accuracy=89.47%
+
+    sparsity=0.80: accuracy=76.87%
+
+    sparsity=0.90: accuracy=38.78%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.88%, 92.68%, 92.22%, 89.47%, 76.87%, 38.78%]
+
+    sparsity=0.40: accuracy=92.92%
+
+    sparsity=0.50: accuracy=92.71%
+
+    sparsity=0.60: accuracy=92.63%
+
+    sparsity=0.70: accuracy=91.88%
+
+    sparsity=0.80: accuracy=89.90%
+
+    sparsity=0.90: accuracy=82.19%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.92%, 92.71%, 92.63%, 91.88%, 89.90%, 82.19%]
+
+    sparsity=0.40: accuracy=92.94%
+
+    sparsity=0.50: accuracy=92.86%
+
+    sparsity=0.60: accuracy=92.65%
+
+    sparsity=0.70: accuracy=92.10%
+
+    sparsity=0.80: accuracy=90.58%
+
+    sparsity=0.90: accuracy=83.65%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.94%, 92.86%, 92.65%, 92.10%, 90.58%, 83.65%]
+
+    sparsity=0.40: accuracy=92.94%
+
+    sparsity=0.50: accuracy=92.92%
+
+    sparsity=0.60: accuracy=92.88%
+
+    sparsity=0.70: accuracy=92.81%
+
+    sparsity=0.80: accuracy=92.63%
+
+    sparsity=0.90: accuracy=91.34%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.94%, 92.92%, 92.88%, 92.81%, 92.63%, 91.34%]
+
+    sparsity=0.40: accuracy=92.91%
+
+    sparsity=0.50: accuracy=92.83%
+
+    sparsity=0.60: accuracy=92.81%
+
+    sparsity=0.70: accuracy=92.97%
+
+    sparsity=0.80: accuracy=92.68%
+
+    sparsity=0.90: accuracy=92.52%
+    sparsity=[0.40,0.50,0.60,0.70,0.80,0.90]: accuracy=[92.91%, 92.83%, 92.81%, 92.97%, 92.68%, 92.52%]
+实验2：开始第 54 号单元
+实验2：完成第 54 号单元，用时 1.25 秒
+实验2：开始第 63 号单元
+实验2：完成第 63 号单元，用时 0.23 秒
+实验2：开始第 66 号单元
+实验2：完成第 66 号单元，用时 0.02 秒
+根据扫描校准后的各层稀疏度： {'backbone.conv0.weight': 0.3, 'backbone.conv1.weight': 0.7987831539577908, 'backbone.conv2.weight': 0.6987831539577907, 'backbone.conv3.weight': 0.6987831539577907, 'backbone.conv4.weight': 0.6987831539577907, 'backbone.conv5.weight': 0.6987831539577907, 'backbone.conv6.weight': 0.6987831539577907, 'backbone.conv7.weight': 0.8987831539577906, 'classifier.weight': 0.3}
+
+实验2：开始第 68 号单元
+实验2：完成第 68 号单元，用时 5.63 秒
+按稀疏度字典完成剪枝
+  backbone.conv0.weight: 0.30
+  backbone.conv1.weight: 0.80
+  backbone.conv2.weight: 0.70
+  backbone.conv3.weight: 0.70
+  backbone.conv4.weight: 0.70
+  backbone.conv5.weight: 0.70
+  backbone.conv6.weight: 0.70
+  backbone.conv7.weight: 0.90
+  classifier.weight: 0.30
+各层剪枝后的稀疏度
+  backbone.conv0.weight: 0.30
+  backbone.conv1.weight: 0.80
+  backbone.conv2.weight: 0.70
+  backbone.conv3.weight: 0.70
+  backbone.conv4.weight: 0.70
+  backbone.conv5.weight: 0.70
+  backbone.conv6.weight: 0.70
+  backbone.conv7.weight: 0.90
+  classifier.weight: 0.30
+稀疏模型大小=8.80 MiB = 25.00%（相对稠密模型大小）
+
+稀疏模型准确率=74.19% （微调前）
+
+实验2：开始第 71 号单元
+实验2：完成第 71 号单元，用时 467.60 秒
+Epoch 1: loss=0.0655, accuracy=92.34%, best=92.34%, seconds=93.4
+
+Epoch 2: loss=0.0517, accuracy=92.70%, best=92.70%, seconds=92.4
+
+Epoch 3: loss=0.0430, accuracy=92.68%, best=92.70%, seconds=94.0
+
+Epoch 4: loss=0.0346, accuracy=92.98%, best=92.98%, seconds=93.9
+
+Epoch 5: loss=0.0298, accuracy=92.89%, best=92.98%, seconds=93.7
+
+实验2：开始第 73 号单元
+实验2：完成第 73 号单元，用时 3.52 秒
+稀疏模型大小=8.80 MiB = 25.00%（相对稠密模型大小）
+
+稀疏模型准确率=92.98% （微调后）
+
+实验2：开始第 75 号单元
+实验2：完成第 75 号单元，用时 3.47 秒
+稠密模型准确率=92.95%
+
+实验2：开始第 78 号单元
+实验2：完成第 78 号单元，用时 0.03 秒
+实验2：开始第 80 号单元
+实验2：完成第 80 号单元，用时 0.86 秒
+* 检查通过：剪枝模型的 MACs 正确。
+
+实验2：开始第 82 号单元
+实验2：完成第 82 号单元，用时 4.12 秒
+剪枝模型准确率=28.14%
+
+实验2：开始第 85 号单元
+实验2：完成第 85 号单元，用时 0.04 秒
+实验2：开始第 87 号单元
+实验2：完成第 87 号单元，用时 9.06 秒
+排序前……
+
+稠密模型准确率=92.95%
+排序后……
+
+排序模型准确率=92.95%
+* 检查通过。
+排序前后分类得分的最大绝对误差： 3.0994415283203125e-06
+
+实验2：开始第 89 号单元
+实验2：完成第 89 号单元，用时 5.70 秒
+ * 不进行排序……
+
+剪枝模型准确率=28.14%
+ * 进行排序……
+
+剪枝模型准确率=36.81%
+
+实验2：开始第 91 号单元
+实验2：完成第 91 号单元，用时 357.52 秒
+Epoch 1: loss=0.1394, accuracy=90.46%, best=90.46%, seconds=75.2
+
+Epoch 2: loss=0.0984, accuracy=91.41%, best=91.41%, seconds=68.9
+
+Epoch 3: loss=0.0617, accuracy=92.36%, best=92.36%, seconds=69.9
+
+Epoch 4: loss=0.0443, accuracy=92.72%, best=92.72%, seconds=71.5
+
+Epoch 5: loss=0.0368, accuracy=92.80%, best=92.80%, seconds=68.9
+
+实验2：开始第 93 号单元
+实验2：完成第 93 号单元，用时 16.29 秒
+模型            准确率     参数量      FP32 MiB  MACs       CPU 毫秒
+dense              92.95    9228362    35.203  606164480    14.827
+fine_grained       92.98    9228362    35.203  606164480    15.240
+channel            92.80    5013666    19.126  305388064    11.322
+
+通道模型的减少比例与加速比： {'unsorted_accuracy': 28.139999389648438, 'prune_ratio': 0.3, 'epochs': [{'epoch': 1, 'loss': 0.13940955304622651, 'accuracy': 90.45999908447266, 'seconds': 75.24293279999983}, {'epoch': 2, 'loss': 0.0983753241109848, 'accuracy': 91.40999603271484, 'seconds': 68.871885200002}, {'epoch': 3, 'loss': 0.061662345769405366, 'accuracy': 92.35999298095703, 'seconds': 69.93037529999856}, {'epoch': 4, 'loss': 0.044273563898801806, 'accuracy': 92.7199935913086, 'seconds': 71.54178520001005}, {'epoch': 5, 'loss': 0.03680613663911819, 'accuracy': 92.79999542236328, 'seconds': 68.94194410000637}], 'sorting_max_abs_logit_error': 3.0994415283203125e-06, 'sorted_dense_accuracy': 92.94999694824219, 'sorted_pruned_accuracy': 36.80999755859375, 'accuracy': 92.79999542236328, 'disk_bytes': 25870693, 'parameters': 5013666, 'size_mib_dense_storage': 19.12561798095703, 'macs': 305388064, 'cpu_latency_ms': 11.322054999909597, 'cpu_latency_samples_ms': [8.8530890000402, 11.322054999909597, 12.175379999971483], 'macs_reduction': 0.4961960423679065, 'parameters_reduction': 0.45671116932777456, 'latency_reduction': 0.2363900782800834, 'cpu_speedup': 1.3095691550833313}
+
+实验2：全部 34 个代码单元完整运行成功，错误数 0。

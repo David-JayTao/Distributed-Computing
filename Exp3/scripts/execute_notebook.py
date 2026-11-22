@@ -9,6 +9,9 @@ from nbclient import NotebookClient
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
 path = root / '09024211_刘酝潇_Lab3.ipynb'
+chinese = root / '09024211_刘酝潇_Lab3_中文版.ipynb'
+if chinese.exists():
+    path = chinese
 nb = nbformat.read(path, as_version=4)
 timings, started = [], {}
 log = (root / 'results/execution.log').open('w', encoding='utf-8', buffering=1)
@@ -34,7 +37,7 @@ def after(cell, cell_index, **kwargs):
             say(out.get('text', '')[-6000:])
 
 
-client = NotebookClient(nb, timeout=14400, kernel_name='distributed-labs',
+client = NotebookClient(nb, timeout=14400, kernel_name=nb.metadata.kernelspec.name,
     resources={'metadata': {'path': str(root)}}, on_cell_execute=before, on_cell_executed=after)
 try:
     client.execute()

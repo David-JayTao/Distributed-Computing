@@ -1,0 +1,206 @@
+[
+  {
+    "cell": 7,
+    "seconds": 0.4114363999979105,
+    "execution_count": 1,
+    "errors": 0
+  },
+  {
+    "cell": 8,
+    "seconds": 49.5803872999968,
+    "execution_count": 2,
+    "errors": 0
+  },
+  {
+    "cell": 9,
+    "seconds": 0.08502069998939987,
+    "execution_count": 3,
+    "errors": 0
+  },
+  {
+    "cell": 10,
+    "seconds": 0.06343540000671055,
+    "execution_count": 4,
+    "errors": 0
+  },
+  {
+    "cell": 11,
+    "seconds": 0.06580010001198389,
+    "execution_count": 5,
+    "errors": 0
+  },
+  {
+    "cell": 12,
+    "seconds": 0.06832289999874774,
+    "execution_count": 6,
+    "errors": 0
+  },
+  {
+    "cell": 13,
+    "seconds": 0.07572849999996834,
+    "execution_count": 7,
+    "errors": 0
+  },
+  {
+    "cell": 15,
+    "seconds": 0.053270400007022545,
+    "execution_count": 8,
+    "errors": 0
+  },
+  {
+    "cell": 17,
+    "seconds": 0.08290500000293832,
+    "execution_count": 9,
+    "errors": 0
+  },
+  {
+    "cell": 19,
+    "seconds": 1.3726827999926172,
+    "execution_count": 10,
+    "errors": 0
+  },
+  {
+    "cell": 20,
+    "seconds": 7.312903300000471,
+    "execution_count": 11,
+    "errors": 0
+  },
+  {
+    "cell": 23,
+    "seconds": 1773.2526623000012,
+    "execution_count": 12,
+    "errors": 0
+  },
+  {
+    "cell": 28,
+    "seconds": 34.649144199996954,
+    "execution_count": 13,
+    "errors": 0
+  },
+  {
+    "cell": 39,
+    "seconds": 0.02077580000332091,
+    "execution_count": 14,
+    "errors": 0
+  },
+  {
+    "cell": 41,
+    "seconds": 1.1753620999952545,
+    "execution_count": 15,
+    "errors": 0
+  },
+  {
+    "cell": 44,
+    "seconds": 1.0494732999941334,
+    "execution_count": 16,
+    "errors": 0
+  },
+  {
+    "cell": 46,
+    "seconds": 0.02212619999772869,
+    "execution_count": 17,
+    "errors": 0
+  },
+  {
+    "cell": 51,
+    "seconds": 0.02387030000681989,
+    "execution_count": 18,
+    "errors": 0
+  },
+  {
+    "cell": 53,
+    "seconds": 337.17104769998696,
+    "execution_count": 19,
+    "errors": 0
+  },
+  {
+    "cell": 54,
+    "seconds": 1.2504861999914283,
+    "execution_count": 20,
+    "errors": 0
+  },
+  {
+    "cell": 63,
+    "seconds": 0.233049900009064,
+    "execution_count": 21,
+    "errors": 0
+  },
+  {
+    "cell": 66,
+    "seconds": 0.02043699999921955,
+    "execution_count": 22,
+    "errors": 0
+  },
+  {
+    "cell": 68,
+    "seconds": 5.631535599997733,
+    "execution_count": 23,
+    "errors": 0
+  },
+  {
+    "cell": 71,
+    "seconds": 467.60266930000216,
+    "execution_count": 24,
+    "errors": 0
+  },
+  {
+    "cell": 73,
+    "seconds": 3.518655399995623,
+    "execution_count": 25,
+    "errors": 0
+  },
+  {
+    "cell": 75,
+    "seconds": 3.4686942000116687,
+    "execution_count": 26,
+    "errors": 0
+  },
+  {
+    "cell": 78,
+    "seconds": 0.027842600000440143,
+    "execution_count": 27,
+    "errors": 0
+  },
+  {
+    "cell": 80,
+    "seconds": 0.8579848999943351,
+    "execution_count": 28,
+    "errors": 0
+  },
+  {
+    "cell": 82,
+    "seconds": 4.1160203000035835,
+    "execution_count": 29,
+    "errors": 0
+  },
+  {
+    "cell": 85,
+    "seconds": 0.038317900005495176,
+    "execution_count": 30,
+    "errors": 0
+  },
+  {
+    "cell": 87,
+    "seconds": 9.064909799999441,
+    "execution_count": 31,
+    "errors": 0
+  },
+  {
+    "cell": 89,
+    "seconds": 5.6977159999951255,
+    "execution_count": 32,
+    "errors": 0
+  },
+  {
+    "cell": 91,
+    "seconds": 357.5217612000124,
+    "execution_count": 33,
+    "errors": 0
+  },
+  {
+    "cell": 93,
+    "seconds": 16.290844600007404,
+    "execution_count": 34,
+    "errors": 0
+  }
+]

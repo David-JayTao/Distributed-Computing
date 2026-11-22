@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-22T08:45:46.148645+00:00",
+  "completed_utc": "2026-11-22T08:58:48.307447+00:00",
+  "code_cells": 41,
+  "all_cells_completed": true,
+  "errors": 0,
+  "kernel_python": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing\\Exp2-Pruning\\.venv\\Scripts\\python.exe",
+  "fresh_kernel": true,
+  "notebook_sha256": "dc82687ba3b6d75aafd9149fdeed804ffdb863ee8db38c58856540fcdc4d247e"
+}

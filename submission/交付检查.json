@@ -1,0 +1,32 @@
+{
+  "notebooks": [
+    {
+      "lab": 2,
+      "notebook": "09024211_刘酝潇_Lab2_中文版.ipynb",
+      "code_cells": 34,
+      "errors": 0,
+      "all_cells_in_order": true,
+      "computational_ast_preserved": true,
+      "data_keys_preserved": true,
+      "sha256": "cf2d96d8a65ab203216ae934123c8ee04318777e91604b94261812cd29ba8631"
+    },
+    {
+      "lab": 3,
+      "notebook": "09024211_刘酝潇_Lab3_中文版.ipynb",
+      "code_cells": 41,
+      "errors": 0,
+      "all_cells_in_order": true,
+      "computational_ast_preserved": true,
+      "data_keys_preserved": true,
+      "sha256": "8bffc76320f378de7b08a2bd62a46e8391b2e418a7d666946ad141cc5b8ae5bf"
+    }
+  ],
+  "submission": "C:\\LYX\\01_code\\PersonalRepos\\Distributed-Computing\\submission\\09024211_刘酝潇_实验二三_中文版.zip",
+  "members_sha256": {
+    "实验二/09024211_刘酝潇_Lab2_中文版.ipynb": "cf2d96d8a65ab203216ae934123c8ee04318777e91604b94261812cd29ba8631",
+    "实验二/09024211_刘酝潇_Lab2_Report.pdf": "858942ac72911a52233f3c5f280f6fbfc87d81e358f19903d4954df03a5685c6",
+    "实验三/09024211_刘酝潇_Lab3_中文版.ipynb": "8bffc76320f378de7b08a2bd62a46e8391b2e418a7d666946ad141cc5b8ae5bf",
+    "实验三/09024211_刘酝潇_实验三报告.pdf": "d8629cd5c72664a6b001efac8fee3a1cfc8a9bb2aa07ea10caef1939c206511c"
+  },
+  "checked_utc": "2026-11-22T09:00:08.007580+00:00"
+}

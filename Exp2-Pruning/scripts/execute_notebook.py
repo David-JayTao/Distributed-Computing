@@ -9,6 +9,9 @@ from nbclient import NotebookClient
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
 path = root / '09024211_刘酝潇_Lab2.ipynb'
+chinese = root / '09024211_刘酝潇_Lab2_中文版.ipynb'
+if chinese.exists():
+    path = chinese
 nb = nbformat.read(path, as_version=4)
 timings = []
 started = {}
@@ -29,7 +32,7 @@ def after(cell, cell_index, **kwargs):
             print(out.get('text', '')[-6000:], flush=True)
 
 
-client = NotebookClient(nb, timeout=7200, kernel_name='exp2-pruning',
+client = NotebookClient(nb, timeout=14400, kernel_name=nb.metadata.kernelspec.name,
                         resources={'metadata': {'path': str(root)}},
                         on_cell_execute=before, on_cell_executed=after)
 try:

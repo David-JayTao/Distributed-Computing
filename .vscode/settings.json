@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/Exp2-Pruning/.venv/Scripts/python.exe",
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "files.encoding": "utf8"
+}
